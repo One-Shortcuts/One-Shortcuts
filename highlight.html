@@ -141,15 +141,14 @@
     </div>
   </div>
   <div class="header-body">
-    <h1 id="page-title" data-en="Black Friday Apple Store 2026" data-th="Black Friday Apple Store 2026">Black Friday Apple Store 2026</h1>
+    <h1 id="page-title" data-en="Kiosk" data-th="Kiosk">Kiosk</h1>
     <p id="page-subtitle" style="font-size:14px;color:var(--text2);margin-top:2px;">
-      <span data-en="27 Nov-30 Nov 2026 here" data-th="27 Nov-30 Nov 2026 here">27 Nov-30 Nov 2026 <a class="promo-link" href="https://www.apple.com/th/shop/gifts/black-friday-event" target="_blank" rel="noopener">here</a></span>
+      <span data-en="Kiosk for online order" data-th="Kiosk for online order">Kiosk for online order</span>
     </p>
   </div>
   <div class="tabs-scroll">
     <div class="tabs">
-      <button class="tab active" onclick="showTab('tab-black-friday')">Black Friday</button>
-      <button class="tab" onclick="showTab('tab-kiosk')">Kiosk</button>
+      <button class="tab active" onclick="showTab('tab-kiosk')">Kiosk</button>
       <button class="tab" onclick="showTab('tab-unidays')">Unidays</button>
     </div>
   </div>
@@ -223,7 +222,7 @@
 </div>
 
 <!-- TAB: BLACK FRIDAY -->
-<div id="tab-black-friday" class="tab-panel active">
+<div id="tab-black-friday" class="tab-panel">
   <div class="sub-tabs-scroll" id="bf-subtabs" aria-label="Black Friday product categories">
     <div class="sub-tabs-inner" id="bf-subtabs-inner"></div>
   </div>
@@ -231,7 +230,7 @@
 </div>
 
 <!-- TAB: KIOSK -->
-<div id="tab-kiosk" class="tab-panel">
+<div id="tab-kiosk" class="tab-panel active">
   <div class="table-card qr-card">
     <div class="store-toggle" aria-label="Choose Apple Store">
       <button class="store-option active" onclick="setKioskStore('iconsiam', true)" data-store-option="iconsiam">Iconsiam</button>
@@ -539,7 +538,7 @@
   renderKioskQR();
   requestNearestKioskStore();
   updateStickyMetrics();
-  updateHeader('tab-black-friday');
+  updateHeader('tab-kiosk');
   if (currentLang !== 'en') setLang(currentLang);
 </script>
 </body>
